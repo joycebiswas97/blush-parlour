@@ -36,7 +36,7 @@ export function Header({
           <span className="font-display text-xl text-on-charcoal-black tracking-wide leading-tight whitespace-nowrap">
             THE BLUSH
           </span>
-          <span className="font-body text-xs text-gold-text-dark whitespace-nowrap hidden sm:block">
+          <span className="font-body text-xs text-gold-text-dark whitespace-nowrap">
             Salon &amp; Makeup Academy by Aditi
           </span>
         </button>
