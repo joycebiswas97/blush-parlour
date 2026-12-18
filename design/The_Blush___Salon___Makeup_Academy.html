@@ -1,0 +1,663 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE BLUSH — Salon &amp; Makeup Academy by Aditi | Barasat, Kolkata</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="30ba395b8a3da50e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#D4AF37',
+        'on-champagne-gold': '#111114',
+        'gold-hover': '#CCA730',
+        'gold-text-light': '#735C00',
+        'gold-text-dark': '#E9C349',
+        'gold-tint': '#FFEFCC',
+        'charcoal-black': '#111114',
+        'on-charcoal-black': '#FFFFFF',
+        'charcoal-elevated': '#1B1B1E',
+        'on-charcoal-elevated': '#FFFFFF',
+        'charcoal-border': '#303033',
+        'blush-pink': '#F9EAEF',
+        'on-blush-pink': '#21191D',
+        'blush-tint': '#FCEDF2',
+        'on-blush-tint': '#21191D',
+        'surface': '#FFFFFF',
+        'on-surface': '#111114',
+        'surface-container': '#F3F0F4',
+        'on-surface-container': '#111114',
+        'on-surface-variant': '#47464A',
+        'on-dark-variant': '#C8C5CA',
+        'outline': '#78767A',
+        'outline-variant': '#D1C3C8',
+        'whatsapp': '#25D366',
+        'on-whatsapp': '#002109',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Sticky Header -->
+    <header class="sticky top-0 z-40 bg-charcoal-black text-on-charcoal-black border-b border-charcoal-border">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex flex-col min-w-0">
+          <span class="font-display text-headline-sm text-on-charcoal-black tracking-wide leading-tight" data-design-text-token="headline-sm">THE BLUSH</span>
+          <span class="font-body text-label-sm text-gold-text-dark truncate" data-design-text-token="label-sm">Salon &amp; Makeup Academy by Aditi</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#services" class="font-label text-label-lg text-on-dark-variant hover:text-gold-text-dark transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Services</a>
+          <a href="#academy" class="font-label text-label-lg text-on-dark-variant hover:text-gold-text-dark transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Academy</a>
+          <a href="#gallery" class="font-label text-label-lg text-on-dark-variant hover:text-gold-text-dark transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Gallery</a>
+          <a href="#reviews" class="font-label text-label-lg text-on-dark-variant hover:text-gold-text-dark transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Reviews</a>
+          <a href="#visit" class="font-label text-label-lg text-on-dark-variant hover:text-gold-text-dark transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Visit Us</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="https://wa.me/919903885460?text=Hello%20The%20Blush%20by%20Aditi%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-4 py-2 rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-lg hover:bg-gold-hover transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-lg">Book Now</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-charcoal-border text-on-charcoal-black hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Nav -->
+      <div id="mobile-menu" hidden class="md:hidden bg-charcoal-elevated border-t border-charcoal-border px-page-margin py-gutter-md">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+          <a href="#services" class="mobile-nav-link py-2 font-label text-label-lg text-on-charcoal-elevated hover:text-gold-text-dark" data-design-text-token="label-lg">Services</a>
+          <a href="#academy" class="mobile-nav-link py-2 font-label text-label-lg text-on-charcoal-elevated hover:text-gold-text-dark" data-design-text-token="label-lg">Academy</a>
+          <a href="#gallery" class="mobile-nav-link py-2 font-label text-label-lg text-on-charcoal-elevated hover:text-gold-text-dark" data-design-text-token="label-lg">Gallery</a>
+          <a href="#reviews" class="mobile-nav-link py-2 font-label text-label-lg text-on-charcoal-elevated hover:text-gold-text-dark" data-design-text-token="label-lg">Reviews</a>
+          <a href="#visit" class="mobile-nav-link py-2 font-label text-label-lg text-on-charcoal-elevated hover:text-gold-text-dark" data-design-text-token="label-lg">Visit Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 2. Hero Section -->
+      <section class="relative bg-charcoal-black text-on-charcoal-black overflow-hidden">
+        <div class="max-w-6xl mx-auto px-page-margin py-gutter-xl md:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg z-10">
+            <!-- Trust Badge -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-4 py-1.5 rounded-full bg-charcoal-elevated border border-champagne-gold text-gold-text-dark font-label text-label-sm">
+              <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span data-design-text-token="label-sm">5.0 ★ (422 Google Reviews) • Barasat&#39;s Trusted Studio</span>
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-charcoal-black text-balance">
+              Luxury Salon, Bridal Artistry &amp; Certified Makeup Academy
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-dark-variant max-w-prose text-pretty">
+              Experience bespoke Indian bridal transformations, hygienic hydra facials, and modern unisex hair care crafted by Aditi and her certified studio team.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md w-full sm:w-auto">
+              <a href="https://wa.me/919903885460?text=Hello%20Aditi%2C%20I%20want%20to%20book%20a%20salon%20or%20bridal%20consultation." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-lg hover:bg-gold-hover transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Book on WhatsApp</span>
+              </a>
+
+              <a href="#services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded-full border border-champagne-gold text-gold-text-dark bg-charcoal-black font-label text-label-lg hover:bg-charcoal-elevated transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Explore Services</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="relative rounded-xl overflow-hidden border border-charcoal-border bg-charcoal-elevated">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZwhestshHU_XfocykIOdtJ7A-W__Kv2SkGXLAF3IETxhbszUnvHWvWjLdfhRfgu162iHWLNNd-73dIYSWDyb3ayaOikgAPUvUxEtIgd7b7R5Bj00Kc6rA1zCabmGK68x2pbzz4LZ2RMjZBwS0kQRNdz_Z512MYToEkDstvSziH7m2zkgam4Ne7CiMFtSP-PcEe_50oMLj1Cv5lt78J5pQGTXqEABDn2vEc0pyQTqhWyJCCXtbcot70ADWZQ" alt="Indian bride with luminous bridal makeup in warm champagne studio lighting at The Blush" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="dadfdf6fdf98f8fb===../../images/hero_bridal_studio.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Services Section -->
+      <section id="services" class="bg-surface text-on-surface py-section">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Curated Salon &amp; Bridal Services
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              From everyday unisex hair and skin rituals to signature Bengali bridal artistry, every service uses sterilized tools and genuine luxury products.
+            </p>
+          </div>
+
+          <!-- Tabbed Layout -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+            <div role="tablist" aria-label="Service categories" class="inline-flex flex-wrap p-gutter-xs rounded-full bg-blush-pink border border-outline-variant gap-gutter-xs">
+              <button role="tab" id="tab-salon" aria-selected="true" aria-controls="panel-salon" tabindex="0" class="service-tab px-5 py-2.5 rounded-full bg-charcoal-black text-on-charcoal-black font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Salon &amp; Skin</span>
+              </button>
+              <button role="tab" id="tab-bridal" aria-selected="false" aria-controls="panel-bridal" tabindex="-1" class="service-tab px-5 py-2.5 rounded-full text-on-blush-pink font-label text-label-lg hover:bg-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Bridal &amp; Party Makeup</span>
+              </button>
+            </div>
+
+            <!-- Panel 1: Salon & Skin -->
+            <div role="tabpanel" id="panel-salon" aria-labelledby="tab-salon" tabindex="0" class="mt-gutter-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-full bg-blush-pink text-gold-text-light flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">content_cut</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Haircut &amp; Styling</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Precision unisex cuts, layers, and voluminous blow-dry finishes tailored to your face.</p>
+                </div>
+                <footer>
+                  <a href="https://wa.me/919903885460?text=Hi%20Aditi%2C%20I%20want%20to%20enquire%20about%20Haircut%20%26%20Styling." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-gold-text-light hover:underline">
+                    <span data-design-text-token="label-lg">Enquire</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-full bg-blush-pink text-gold-text-light flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">spa</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Hair Spa &amp; Treatments</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Deep-nourishing keratin, smoothing, and restorative scalp therapy for silky shine.</p>
+                </div>
+                <footer>
+                  <a href="https://wa.me/919903885460?text=Hi%20Aditi%2C%20I%20want%20to%20enquire%20about%20Hair%20Spa%20%26%20Treatments." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-gold-text-light hover:underline">
+                    <span data-design-text-token="label-lg">Enquire</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-full bg-blush-pink text-gold-text-light flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">water_drop</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Hydra Facial &amp; Skincare</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Painless, ultra-hygienic multi-step hydration for instant glass-skin radiance.</p>
+                </div>
+                <footer>
+                  <a href="https://wa.me/919903885460?text=Hi%20Aditi%2C%20I%20want%20to%20enquire%20about%20Hydra%20Facial%20%26%20Skincare." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-gold-text-light hover:underline">
+                    <span data-design-text-token="label-lg">Enquire</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-full bg-blush-pink text-gold-text-light flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">auto_awesome</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Waxing &amp; Grooming</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Gentle Rica waxing, threading, manicure, and pedicure in a spotless studio.</p>
+                </div>
+                <footer>
+                  <a href="https://wa.me/919903885460?text=Hi%20Aditi%2C%20I%20want%20to%20enquire%20about%20Waxing%20%26%20Grooming." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-gold-text-light hover:underline">
+                    <span data-design-text-token="label-lg">Enquire</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+            </div>
+
+            <!-- Panel 2: Bridal & Party Makeup -->
+            <div role="tabpanel" id="panel-bridal" aria-labelledby="tab-bridal" tabindex="0" hidden class="mt-gutter-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-full bg-blush-pink text-gold-text-light flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">brush</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">HD &amp; Airbrush Bridal Makeup</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Long-wear, sweat-resistant bridal artistry crafted for traditional and modern brides.</p>
+                </div>
+                <footer>
+                  <a href="https://wa.me/919903885460?text=Hi%20Aditi%2C%20I%20want%20to%20enquire%20about%20HD%20%26%20Airbrush%20Bridal%20Makeup." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-gold-text-light hover:underline">
+                    <span data-design-text-token="label-lg">Enquire</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-full bg-blush-pink text-gold-text-light flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">diamond</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Reception &amp; Engagement Looks</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Soft-glam shimmer, sculpted contours, and camera-ready evening elegance.</p>
+                </div>
+                <footer>
+                  <a href="https://wa.me/919903885460?text=Hi%20Aditi%2C%20I%20want%20to%20enquire%20about%20Reception%20%26%20Engagement%20Looks." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-gold-text-light hover:underline">
+                    <span data-design-text-token="label-lg">Enquire</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-full bg-blush-pink text-gold-text-light flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">celebration</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Party Makeover</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Dewy skin prep and customized glam for wedding guests and festive evenings.</p>
+                </div>
+                <footer>
+                  <a href="https://wa.me/919903885460?text=Hi%20Aditi%2C%20I%20want%20to%20enquire%20about%20Party%20Makeover." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-gold-text-light hover:underline">
+                    <span data-design-text-token="label-lg">Enquire</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-full bg-blush-pink text-gold-text-light flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">checkroom</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Draping &amp; Hair Styling</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Crisp Banarasi saree draping, floral gajra buns, and statement waves.</p>
+                </div>
+                <footer>
+                  <a href="https://wa.me/919903885460?text=Hi%20Aditi%2C%20I%20want%20to%20enquire%20about%20Draping%20%26%20Hair%20Styling." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-gold-text-light hover:underline">
+                    <span data-design-text-token="label-lg">Enquire</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Makeup Academy Highlight Banner -->
+      <section id="academy" class="bg-charcoal-black text-on-charcoal-black py-section">
+        <div class="max-w-6xl mx-auto px-page-margin">
+          <div class="rounded-xl bg-charcoal-elevated border border-champagne-gold p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 flex flex-col items-start gap-gutter-md">
+              <span class="inline-flex items-center gap-gutter-xs px-3.5 py-1 rounded-full bg-charcoal-black border border-champagne-gold text-gold-text-dark font-label text-label-sm" data-design-text-token="label-sm">
+                Certified Pro Training • Barasat
+              </span>
+
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-charcoal-elevated text-balance" data-design-text-token="headline-lg">
+                Learn From the Best — Makeup Academy by Aditi
+              </h2>
+
+              <p class="font-body text-body-md text-on-dark-variant max-w-prose text-pretty" data-design-text-token="body-md">
+                Launch your career as a confident makeup artist or master your own everyday look with small-batch, live-model mentoring directly under Aditi.
+              </p>
+
+              <ul class="flex flex-col gap-gutter-sm w-full">
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-gold-text-dark text-title-md" aria-hidden="true">verified</span>
+                  <span class="font-body text-body-md text-on-charcoal-elevated" data-design-text-token="body-md">Hands-on bridal &amp; self-grooming courses</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-gold-text-dark text-title-md" aria-hidden="true">verified</span>
+                  <span class="font-body text-body-md text-on-charcoal-elevated" data-design-text-token="body-md">International-standard techniques &amp; skin prep</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-gold-text-dark text-title-md" aria-hidden="true">verified</span>
+                  <span class="font-body text-body-md text-on-charcoal-elevated" data-design-text-token="body-md">Industry-recognized completion certification</span>
+                </li>
+              </ul>
+
+              <a href="https://wa.me/919903885460?text=Hello%20Aditi%2C%20I%20would%20like%20to%20enquire%20for%20the%20next%20Makeup%20Academy%20batch." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-lg hover:bg-gold-hover transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Enquire for Next Batch</span>
+              </a>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="rounded-lg overflow-hidden border border-charcoal-border">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPy2IkwgEXQiofSv2sm59955Sn3Kx0V2ZvPziKDDzGObaQqAO-DXzsmWBPj1-FHXlL2ClHf88q2YDsu-2uSB7ZsL1eCGtDdBU49IwthdpF001_buce9JAM4x_BdWiRJNpgvWupQ6N80wVTP6VKQQqOjh6EpMHQIs9iHSwQ16vFyywJoNiTDaA6mnwVPMke-NmJODRoICO06xCvm0HtWfw6aO-FiwdoTM28RtVy9-EDIBtQ2nRum_J4vVFuox0" alt="Makeup Academy by Aditi hands-on bridal training session" class="w-full aspect-video object-cover" data-stitch-original-src="7b16c0ca05f7adce===../../images/academy_masterclass.jpg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Portfolio Gallery -->
+      <section id="gallery" class="bg-surface text-on-surface py-section">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-prose">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Studio &amp; Bridal Portfolio
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              A glimpse into our signature bridal makeovers, floral hair artistry, and glowing skin rituals.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 md:grid-cols-3 gap-gutter-md">
+            <figure class="rounded-lg overflow-hidden border border-outline-variant bg-blush-tint">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_HHhKXW-xZeUBrOa79F8B_ENHfJXTWZfSdo0eHte-RRQMn912PlcI39LzrRxNY3G21zvRbo7oXi-VWyvxO9hwT5IaWfzVxF0OMNh6JolGaU0VQ4g3Q9YaQIgOJjqSQJxZccv-pDVrtOQAcMgKlK9WgEoDT_t4NX-aO91rm3d1Mc6BBJQKkG4VQ_MSQGt-JmClH1t4IWMmcjx7JdR4148FWZP5rTIlURYd-pPtwa3fPxo42V7xAw3OCXUPI3ivnIk" alt="Bengali bridal makeup transformation" class="w-full aspect-square object-cover" data-stitch-original-src="9f22c68c2f189a27===../../images/gallery_bridal_makeup.jpg">
+            </figure>
+            <figure class="rounded-lg overflow-hidden border border-outline-variant bg-blush-tint">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDG5TOCxR0akELxmg7Ae1OtKC7t6d3Lm-ehsPJxC2c6VRMl0BmYAr60oxDEy0Lzu0VD54gfpiWTqCTIgqZak_nbPzpiMgu__khIZeT5o6xj6tion0cUOP7G6VReSfvjF3oT7ST1kUnjsarjAc6Z4JOmhGNHlKe3DDW0p96ZWNTaQw0QpIU-tNd27TActol8mWw_zrKKo0ZQSkK4JwUuq7Y7v4Vj2HdxfjaLMAdy6eT3mhc81q6rSzhqwwwkrNjlRw" alt="Bridal floral bun hair styling" class="w-full aspect-square object-cover" data-stitch-original-src="0cabf20bc60edb2c===../../images/gallery_hair_styling.jpg">
+            </figure>
+            <figure class="rounded-lg overflow-hidden border border-outline-variant bg-blush-tint">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqVEmP41-9VSJ3bpYCaBnxwIk15LvPqJTF7Y4ahlSCZZ54vtbSaxDjVTpJlSkC61AB3vSTUOQJWP_Fbh5PKuxhW-lCUSFtrs5mPkz2tUj8CGCTq2Gt23CReMHQL_apgYRb1rokEVWLMm2I7vrRtLfsFoBinvNpZ3bhY7HJ-yi0S4GPWnoDz6IzxuDZr_JiLzjWycdFbmSLK7DPntFIG0L607HOMkOcRhChxf-HeBN5Xk3bFzC_mX9xQqDhj56C2A" alt="Hygienic hydra facial skincare treatment" class="w-full aspect-square object-cover" data-stitch-original-src="56975f084d318378===../../images/gallery_hydra_facial.jpg">
+            </figure>
+            <figure class="rounded-lg overflow-hidden border border-outline-variant bg-blush-tint">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZpc2vvBUGhM7rFvMGbfpe8Ec_e1J2DQDcdkU2KcQMisE6vPKeCqjVq83XshjtLcie3s4cIO0jcNge3ch5On5LEWOY8bpFXpIi7qpFgb3HdNYe2Z-McND3CpBv5VXL_7-1T2JNpX1bA-SnRaj9oJ5bOA18Ca-9n4YcjSAeVVeSwq74Q8eH3sMFT1dl3UKpF1wk0VUnPooEnBv0d1J9p4f4D5u2EBu4_GWVqE4kK9wopKqZnKCu2IquEzB8xl7R0hk" alt="Evening reception glam makeup look" class="w-full aspect-square object-cover" data-stitch-original-src="474356bd4585db0a===../../images/gallery_reception_look.jpg">
+            </figure>
+            <figure class="rounded-lg overflow-hidden border border-outline-variant bg-blush-tint">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxcw3T1NnLsNcD0I49iyFnqiC68tV19x8V-CPKifjSQGOPrn80pI_SEHj3_MoJ-aFYFlIM4c16VSIjIrA_wiuXrWQ8ORtGjxOaT0VMgAu153zzuZwDFjaAOcXSyL7X4DIssTJF2PehU091lRQMLgI2tQL07PWIUQW5V50li6JeVJs-9I3LdEluF-KBKrg1yCSIsaF0AuwF6INQW-BhEBHpq4E3PuyLTYuuAg1L6lPl3NE4oDU-Pc82H0c" alt="Glossy hair spa and keratin finish" class="w-full aspect-square object-cover" data-stitch-original-src="852f3b4a11b67f30===../../images/gallery_hair_spa.jpg">
+            </figure>
+            <figure class="rounded-lg overflow-hidden border border-outline-variant bg-blush-tint">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBf-eceych7OZF2c9IwRn0eqMA46uhzanGSJSPiPSwASPNgb5qkc8jN5KmrMmm2c1RnMYG2zhJWmX7lCTlFL0DDSJ-YYar7kWoQQPkPM-EsE2UBeHPdvqpeF8MxbWDfo5PVl30BeilnpZ31AAgkWDyjuvOMAKr-AobIpPwwiPPUQHSHTDVrZu-7sTPEJ7nDdOFFCgj6Hr_Ip0EvrJp2HNPGvI4GRpCN7xnA2Nwy_2Bj6wWZDWW4C24Ofsv-PJ-IRYs" alt="Modern party makeover styling" class="w-full aspect-square object-cover" data-stitch-original-src="3297fb70db451f82===../../images/gallery_party_makeover.jpg">
+            </figure>
+          </div>
+
+          <p class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+            Sample preview — real studio &amp; bridal portfolio will be added here.
+          </p>
+        </div>
+      </section>
+
+      <!-- 6. Client Reviews Section -->
+      <section id="reviews" class="bg-blush-pink text-on-blush-pink py-section">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-component-id="badge-status-light" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-gutter-xs px-4 py-1.5 rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-sm">
+                <span class="material-symbols-outlined text-gold-text-light text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span data-design-text-token="label-sm">5.0 ★ Rating on Google</span>
+              </span>
+
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-blush-pink text-balance" data-design-text-token="headline-lg">
+                Loved by 422+ Clients in Barasat
+              </h2>
+            </div>
+
+            <p class="font-body text-body-md text-on-surface-variant max-w-sm" data-design-text-token="body-md">
+              Trusted for spotless hygiene, transparent pricing, and warm personal care.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-gold-text-light" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  &#34;Got my hydra facial done here—completely painless, super hygienic, and my skin felt fresh and glowing immediately without any redness.&#34;
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Sohini Mukherjee</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Hydra Facial</span>
+              </footer>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-gold-text-light" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  &#34;Their hair spa transformed my dry, frizzy hair into soft, manageable silk. Best unisex salon experience near Champadali More.&#34;
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Moumita Dasgupta</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Hair Spa</span>
+              </footer>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-surface border border-outline-variant flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-gold-text-light" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  &#34;Aditi di and her team gave me my dream bridal look within a very reasonable budget. Natural base, zero cakeyness, stayed intact all night!&#34;
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Rituparna Sen</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Bridal Makeup</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. Location & Footer -->
+    <footer id="visit" class="bg-charcoal-black text-on-charcoal-black py-section border-t border-charcoal-border">
+      <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-display text-headline-md text-on-charcoal-black" data-design-text-token="headline-md">THE BLUSH</span>
+            <span class="font-body text-body-md text-gold-text-dark" data-design-text-token="body-md">Salon &amp; Makeup Academy by Aditi</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-gold-text-dark text-title-md mt-0.5" aria-hidden="true">location_on</span>
+              <p class="font-body text-body-md text-on-dark-variant" data-design-text-token="body-md">
+                Taki Rd, beside Bijoya Cinema Hall, Champadali More, Barasat, Kolkata - 700124
+              </p>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-gold-text-dark text-title-md" aria-hidden="true">call</span>
+              <a href="tel:+919903885460" class="font-body text-body-md text-on-charcoal-black hover:text-gold-text-dark tabular-nums" data-design-text-token="body-md">
+                099038 85460
+              </a>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-gold-text-dark text-title-md" aria-hidden="true">schedule</span>
+              <p class="font-body text-body-md text-on-dark-variant" data-design-text-token="body-md">
+                Mon–Sat: 10 AM – 9 PM
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Embedded Map Card -->
+        <div class="lg:col-span-6">
+          <div class="rounded-lg bg-charcoal-elevated border border-charcoal-border p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <div class="w-10 h-10 rounded-full bg-charcoal-black border border-champagne-gold text-gold-text-dark flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">map</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-on-charcoal-elevated" data-design-text-token="title-md">Champadali More, Barasat</span>
+                  <span class="font-body text-label-sm text-on-dark-variant" data-design-text-token="label-sm">Beside Bijoya Cinema Hall • Taki Road</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://maps.google.com/?q=The+Blush+Salon+%26+Makeup+Academy+Taki+Rd+Champadali+More+Barasat+Kolkata+700124" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-champagne-gold text-on-champagne-gold font-label text-label-lg hover:bg-gold-hover transition-colors duration-state-change ease-state-change w-full sm:w-auto self-start">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+              <span data-design-text-token="label-lg">Open in Google Maps</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-page-margin mt-gutter-xl pt-gutter-lg border-t border-charcoal-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+        <p class="font-body text-label-sm text-on-dark-variant" data-design-text-token="label-sm">
+          © 2026 The Blush Salon &amp; Makeup Academy by Aditi. All rights reserved.
+        </p>
+        <p class="font-body text-label-sm text-on-dark-variant" data-design-text-token="label-sm">
+          Barasat, Kolkata - 700124
+        </p>
+      </div>
+    </footer>
+
+    <!-- Floating Green WhatsApp Button -->
+    <a href="https://wa.me/919903885460?text=Hello%20The%20Blush%20by%20Aditi%2C%20I%20have%20a%20booking%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with The Blush on WhatsApp" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="fixed bottom-5 right-5 z-50 inline-flex items-center justify-center w-14 h-14 rounded-full bg-whatsapp text-on-whatsapp shadow-lg hover:scale-105 transition-transform duration-state-change ease-state-change">
+      <span class="material-symbols-outlined text-headline-md" aria-hidden="true">chat</span>
+    </a>
+
+  </div>
+
+  <script>
+    (function () {
+      // Mobile menu toggle
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+        var mobileLinks = mobileMenu.querySelectorAll('.mobile-nav-link');
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Service Tabs switcher
+      var tabs = document.querySelectorAll('.service-tab');
+      var panels = [
+        document.getElementById('panel-salon'),
+        document.getElementById('panel-bridal')
+      ];
+
+      function activateTab(selectedTab) {
+        tabs.forEach(function (tab, index) {
+          var isSelected = tab === selectedTab;
+          tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+          if (isSelected) {
+            tab.classList.add('bg-charcoal-black', 'text-on-charcoal-black');
+            tab.classList.remove('text-on-blush-pink', 'hover:bg-surface');
+          } else {
+            tab.classList.remove('bg-charcoal-black', 'text-on-charcoal-black');
+            tab.classList.add('text-on-blush-pink', 'hover:bg-surface');
+          }
+          if (panels[index]) {
+            if (isSelected) {
+              panels[index].removeAttribute('hidden');
+            } else {
+              panels[index].setAttribute('hidden', '');
+            }
+          }
+        });
+      }
+
+      tabs.forEach(function (tab, idx) {
+        tab.addEventListener('click', function () {
+          activateTab(tab);
+        });
+        tab.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            var nextIdx = e.key === 'ArrowRight' ? (idx + 1) % tabs.length : (idx - 1 + tabs.length) % tabs.length;
+            tabs[nextIdx].focus();
+            activateTab(tabs[nextIdx]);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

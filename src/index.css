@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-champagne-gold: #D4AF37;
+  --color-on-champagne-gold: #111114;
+  --color-gold-hover: #CCA730;
+  --color-gold-text-light: #735C00;
+  --color-gold-text-dark: #E9C349;
+  --color-gold-tint: #FFEFCC;
+  --color-charcoal-black: #111114;
+  --color-on-charcoal-black: #FFFFFF;
+  --color-charcoal-elevated: #1B1B1E;
+  --color-on-charcoal-elevated: #FFFFFF;
+  --color-charcoal-border: #303033;
+  --color-blush-pink: #F9EAEF;
+  --color-on-blush-pink: #21191D;
+  --color-blush-tint: #FCEDF2;
+  --color-on-blush-tint: #21191D;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #111114;
+  --color-surface-container: #F3F0F4;
+  --color-on-surface-container: #111114;
+  --color-on-surface-variant: #47464A;
+  --color-on-dark-variant: #C8C5CA;
+  --color-outline: #78767A;
+  --color-outline-variant: #D1C3C8;
+  --color-whatsapp: #25D366;
+  --color-on-whatsapp: #002109;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Poppins", sans-serif;
+  --font-body: "Poppins", sans-serif;
+  --font-label: "Poppins", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

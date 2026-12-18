@@ -1,0 +1,6 @@
+{
+  "name": "THE BLUSH — Salon & Makeup Academy by Aditi",
+  "description": "Luxury unisex salon, Bengali bridal artistry, painless hydra facials, and certified makeup academy in Barasat, Kolkata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
